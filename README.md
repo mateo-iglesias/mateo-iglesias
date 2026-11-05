@@ -1,7 +1,5 @@
 ### Hola, soy Mateo 👋
 
-Tecnólogo en Finanzas y estudiante de Ingeniería de Sistemas con más de 4 años de experiencia en tecnología y telecomunicaciones. Uno la mirada de negocio de las finanzas con la disciplina técnica de la operación de redes: uso Python y SQL para responder preguntas concretas con datos reales y convertir los hallazgos en decisiones. Mi objetivo es aportar en equipos de Análisis de Datos, donde el criterio financiero y la experiencia técnica se traducen en mejores decisiones.
-
-**Herramientas que uso:** Python · SQL · Power BI
+Me especializo en redes y soporte TI, con un enfoque práctico y orientado a resultados: diagnostico, resuelvo y mantengo la infraestructura funcionando de forma estable y segura. Tengo más de 4 años de experiencia en entornos ISP, estoy terminando Ingeniería de Sistemas y actualmente profundizo en redes y telecomunicaciones.
 
 📫 Conectemos en [LinkedIn](https://www.linkedin.com/in/anderson-mateo-iglesias-suarez-0a8b69262/)
